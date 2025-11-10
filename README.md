@@ -7,3 +7,14 @@
 6. advanced debugging and analysis
 7. UCI protocol extension
 8. automatted testing framework 
+---
+# 1. Create the project structure
+professional-chess-engine/
+├── src/
+│   ├── core/
+│   ├── search/
+│   ├── evaluation/
+│   └── uci/
+├── tests/
+├── data/
+└── docs/
